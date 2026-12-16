@@ -190,4 +190,4 @@ MIT
 
 </div>
 
-[^platforms]: Linux, Steam Deck and macOS have not been tested on real setups yet.
+[^platforms]: Steam Deck and macOS have not been tested on real setups yet.
